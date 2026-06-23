@@ -1,0 +1,87 @@
+{
+  "name": "Captain X | حاسبة الكابتن",
+  "short_name": "Captain X",
+  "description": "إدارة مالية احترافية للكابتن المحترف — تتبع دخلك ومصاريفك وأهدافك",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#0a0d14",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "إدخال سريع",
+      "short_name": "شيفت سريع",
+      "description": "سجّل دخل شيفت جديد بسرعة",
+      "url": "./index.html#quick",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "وصلت للعميل",
+      "short_name": "وصلت",
+      "description": "سجّل وصولك للعميل وابدأ انتظار",
+      "url": "./index.html?sw_action=trip_arrived",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "بدء رحلة",
+      "short_name": "ابدأ رحلة",
+      "description": "الزبون ركب — ابدأ الرحلة",
+      "url": "./index.html?sw_action=trip_start",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "إنهاء رحلة",
+      "short_name": "أنهِ رحلة",
+      "description": "أنهِ الرحلة الحالية",
+      "url": "./index.html?sw_action=trip_end",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

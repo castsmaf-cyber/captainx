@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- خلفية دائرية -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c2433"/>
+      <stop offset="100%" style="stop-color:#0a0d14"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fcd34d"/>
+      <stop offset="50%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <linearGradient id="wheelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- خلفية -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)"/>
+
+  <!-- حلقة ذهبية زخرفية -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="rgba(245,158,11,0.15)" stroke-width="2"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="rgba(245,158,11,0.08)" stroke-width="1"/>
+
+  <!-- الموتوسيكل — الجسم الرئيسي -->
+  <!-- الإطار -->
+  <path d="M155 290 L190 230 L260 225 L310 255 L315 290"
+        stroke="url(#goldGrad)" stroke-width="10" fill="none"
+        stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+
+  <!-- الجسم العلوي / الكبوت -->
+  <path d="M190 230 L215 195 L268 192 L295 215 L260 225 Z"
+        fill="url(#goldGrad)" opacity="0.9"/>
+
+  <!-- المقعد -->
+  <path d="M220 225 L260 222 L285 235 L240 240 Z"
+        fill="url(#goldGrad)" opacity="0.7"/>
+
+  <!-- الزعبوط الأمامي -->
+  <path d="M295 215 L320 250 L315 290"
+        stroke="url(#goldGrad)" stroke-width="8" fill="none"
+        stroke-linecap="round"/>
+
+  <!-- الزعبوط الخلفي -->
+  <path d="M190 230 L168 265 L158 290"
+        stroke="url(#goldGrad)" stroke-width="8" fill="none"
+        stroke-linecap="round"/>
+
+  <!-- العجلة الأمامية -->
+  <circle cx="315" cy="310" r="42" fill="none" stroke="url(#wheelGrad)" stroke-width="8"/>
+  <circle cx="315" cy="310" r="28" fill="none" stroke="url(#wheelGrad)" stroke-width="4" opacity="0.5"/>
+  <circle cx="315" cy="310" r="8" fill="url(#goldGrad)"/>
+  <!-- سبوك الأمامية -->
+  <line x1="315" y1="268" x2="315" y2="352" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="273" y1="310" x2="357" y2="310" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="285" y1="280" x2="345" y2="340" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="345" y1="280" x2="285" y2="340" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+
+  <!-- العجلة الخلفية -->
+  <circle cx="160" cy="310" r="42" fill="none" stroke="url(#wheelGrad)" stroke-width="8"/>
+  <circle cx="160" cy="310" r="28" fill="none" stroke="url(#wheelGrad)" stroke-width="4" opacity="0.5"/>
+  <circle cx="160" cy="310" r="8" fill="url(#goldGrad)"/>
+  <!-- سبوك الخلفية -->
+  <line x1="160" y1="268" x2="160" y2="352" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="118" y1="310" x2="202" y2="310" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="130" y1="280" x2="190" y2="340" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+  <line x1="190" y1="280" x2="130" y2="340" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
+
+  <!-- العلامة التجارية X -->
+  <text x="256" y="175" text-anchor="middle"
+        font-family="Arial Black, sans-serif"
+        font-size="52" font-weight="900"
+        fill="url(#goldGrad)" filter="url(#glow)"
+        letter-spacing="-2">X</text>
+
+  <!-- النص السفلي -->
+  <text x="256" y="388" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="22" font-weight="700"
+        fill="url(#goldGrad)" opacity="0.9"
+        letter-spacing="2">CAPTAIN</text>
+
+  <!-- خط زخرفي -->
+  <line x1="156" y1="395" x2="356" y2="395"
+        stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- نقاط زخرفية -->
+  <circle cx="140" cy="395" r="3" fill="url(#goldGrad)" opacity="0.5"/>
+  <circle cx="372" cy="395" r="3" fill="url(#goldGrad)" opacity="0.5"/>
+
+  <!-- توهج خلفي -->
+  <circle cx="256" cy="256" r="180" fill="radial-gradient(circle, rgba(245,158,11,0.05), transparent)" opacity="0.3"/>
+</svg>
